@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order History - Agri Nexus</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <aside class="sidebar">
+        <div class="logo-section">
+          <i class="fas fa-industry logo-icon"></i>
+          <h2>Agri Nexus</h2>
+        </div>
+        <nav class="menu">
+          <a href="industrial-dashboard.html" class="menu-item"
+            ><i class="fas fa-home"></i> Dashboard</a
+          >
+          <a href="place-order.html" class="menu-item"
+            ><i class="fas fa-shopping-cart"></i> Place Order</a
+          >
+          <a href="order-history.html" class="menu-item active"
+            ><i class="fas fa-history"></i> Order History</a
+          >
+          <a href="#" class="menu-item"
+            ><i class="fas fa-chart-line"></i> Analytics</a
+          >
+          <a href="#" class="menu-item"><i class="fas fa-cog"></i> Settings</a>
+        </nav>
+        <div class="logout-section">
+          <a href="index.html" class="menu-item"
+            ><i class="fas fa-sign-out-alt"></i> Logout</a
+          >
+        </div>
+      </aside>
+      <main class="main-content">
+        <header class="top-bar">
+          <h1>Your Order History</h1>
+        </header>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Order ID</th>
+                <th>Date</th>
+                <th>Quantity (kg)</th>
+                <th>Status</th>
+                <th>Total Cost</th>
+                <th>Invoice</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>#AN-58923</td>
+                <td>2026-02-01</td>
+                <td>2000</td>
+                <td><span class="status-shipped">Shipped</span></td>
+                <td>₹ 40,000</td>
+                <td><a href="#" class="action-link">Download</a></td>
+              </tr>
+              <tr>
+                <td>#AN-58922</td>
+                <td>2026-01-25</td>
+                <td>1500</td>
+                <td><span class="status-delivered">Delivered</span></td>
+                <td>₹ 30,000</td>
+                <td><a href="#" class="action-link">Download</a></td>
+              </tr>
+              <tr>
+                <td>#AN-58921</td>
+                <td>2026-01-18</td>
+                <td>1000</td>
+                <td><span class="status-delivered">Delivered</span></td>
+                <td>₹ 20,000</td>
+                <td><a href="#" class="action-link">Download</a></td>
+              </tr>
+              <tr>
+                <td>#AN-58920</td>
+                <td>2026-01-10</td>
+                <td>2500</td>
+                <td><span class="status-delivered">Delivered</span></td>
+                <td>₹ 50,000</td>
+                <td><a href="#" class="action-link">Download</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
