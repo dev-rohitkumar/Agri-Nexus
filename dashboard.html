@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agri Nexus Admin Dashboard</title>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <aside class="sidebar">
+        <div class="logo-section">
+          <i class="fas fa-wheat logo-icon"></i>
+          <h2>Agri Nexus</h2>
+        </div>
+
+        <nav class="menu">
+          <a href="#" class="menu-item active"
+            ><i class="fas fa-home"></i> Dashboard</a
+          >
+          <a href="#" class="menu-item"
+            ><i class="fas fa-users"></i> Customers</a
+          >
+          <a href="#" class="menu-item"
+            ><i class="fas fa-clipboard-list"></i> Orders</a
+          >
+          <a href="#" class="menu-item"
+            ><i class="fas fa-chart-pie"></i> Analytics</a
+          >
+          <a href="#" class="menu-item"><i class="fas fa-cog"></i> Settings</a>
+        </nav>
+
+        <div class="logout-section">
+          <a href="index.html" class="menu-item"
+            ><i class="fas fa-sign-out-alt"></i> Logout</a
+          >
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="top-bar">
+          <h1>Agri Nexus AI Marketplace</h1>
+          <div class="user-profile">
+            <span>Welcome, Admin</span>
+            <div class="avatar">
+              <img
+                src="https://ui-avatars.com/api/?name=Admin&background=random"
+                alt="Admin"
+              />
+            </div>
+          </div>
+        </header>
+
+        <div class="stats-grid">
+          <div class="stat-card green">
+            <div class="icon-box"><i class="fas fa-leaf"></i></div>
+            <div class="stat-info">
+              <p>Total Stubble Collected</p>
+              <h3>12,450 kg</h3>
+            </div>
+          </div>
+          <div class="stat-card blue">
+            <div class="icon-box"><i class="fas fa-industry"></i></div>
+            <div class="stat-info">
+              <p>Industrial Orders</p>
+              <h3>18</h3>
+            </div>
+          </div>
+          <div class="stat-card yellow">
+            <div class="icon-box"><i class="fas fa-smog"></i></div>
+            <div class="stat-info">
+              <p>CO2 Emissions Reduced</p>
+              <h3>7,850 kg</h3>
+            </div>
+          </div>
+          <div class="stat-card red">
+            <div class="icon-box"><i class="fas fa-rupee-sign"></i></div>
+            <div class="stat-info">
+              <p>Revenue Generated</p>
+              <h3>₹ 2,68,700</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="middle-section">
+          <div class="map-card">
+            <div id="map"></div>
+            <div class="map-overlay-info">
+              <div class="cluster-badge">
+                <strong>Cluster 1</strong>
+                <span>4,500 kg</span>
+              </div>
+              <div class="cluster-badge">
+                <strong>Cluster 2</strong>
+                <span>5,200 kg</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="logistics-card">
+            <h3>Logistics Overview</h3>
+            <div class="logistics-list">
+              <div class="logistics-item green-bg">
+                <i class="fas fa-truck"></i>
+                <div class="log-text">
+                  <strong>7 Active Trucks</strong>
+                </div>
+              </div>
+              <div class="logistics-item orange-bg">
+                <i class="fas fa-route"></i>
+                <div class="log-text">
+                  <strong>42 km</strong>
+                  <span>Today's Route</span>
+                </div>
+              </div>
+              <div class="logistics-item red-bg">
+                <i class="fas fa-wallet"></i>
+                <div class="log-text">
+                  <strong>₹ 3,100</strong>
+                  <span>Today's Revenue Saved</span>
+                </div>
+              </div>
+              <div class="logistics-item blue-bg">
+                <i class="fas fa-layer-group"></i>
+                <div class="log-text">
+                  <strong>3 Active Clusters</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tables-grid">
+          <div class="table-card">
+            <div class="card-header">
+              <h3>Recent Orders</h3>
+              <a href="#" class="view-all">View All</a>
+            </div>
+            <table>
+              <thead>
+                <tr>
+                  <th>Industrial Buyer</th>
+                  <th>Cluster</th>
+                  <th>Quantity (kg)</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="orders-body"></tbody>
+            </table>
+          </div>
+
+          <div class="table-card">
+            <div class="card-header">
+              <h3>Active Farmers</h3>
+              <a href="#" class="view-all">View All</a>
+            </div>
+            <table>
+              <thead>
+                <tr>
+                  <th>Farmer</th>
+                  <th>Village</th>
+                  <th>Weight</th>
+                  <th>Quality</th>
+                  <th>Last Pickup</th>
+                </tr>
+              </thead>
+              <tbody id="farmers-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
